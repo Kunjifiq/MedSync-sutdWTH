@@ -1,0 +1,7 @@
+.env
+meds/
+uploads/
+firmware/medbox/config.h
+.DS_Store
+# has the real Wi-Fi password hard-coded
+firmware/test_wifi/test_wifi.ino

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f4c4a">
+<title>Medicine Box</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#today">Medicine Box</a>
+    <button type="button" id="net" class="net" aria-label="Telegram connection: checking" title="Checking the Telegram connection…"></button>
+    <label class="lang"><span class="lang-label">Language</span>
+      <select id="lang" aria-label="Language for medicine text">
+        <option value="en">English</option>
+        <option value="zh">中文 (Mandarin)</option>
+        <option value="ms">Bahasa Melayu (Malay)</option>
+        <option value="ta">தமிழ் (Tamil)</option>
+        <option value="tl">Tagalog</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="my">မြန်မာ (Burmese)</option>
+        <option value="bn">বাংলা (Bengali)</option>
+      </select>
+    </label>
+    <nav class="tabs" id="tabs">
+      <a href="#today" data-route="today">Today</a>
+      <a href="#add" data-route="add">Add medicine</a>
+      <a href="#ask" data-route="ask">Ask</a>
+      <a href="#confirm" data-route="confirm" id="tab-confirm" hidden>Check <span class="count" id="draft-count"></span></a>
+      <a href="/api/printout" target="_blank" rel="noopener" class="tab-print">Print list</a>
+      <a href="/verification" class="tab-verify">How we check</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<div id="lightbox" hidden role="dialog" aria-label="Label photo, tap to close">
+  <img alt="Label photo enlarged">
+  <span class="lightbox-hint">Tap anywhere to close</span>
+</div>
+
+<noscript><p style="padding:24px">This app needs JavaScript turned on.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

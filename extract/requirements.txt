@@ -1,0 +1,2 @@
+# model gateway is called with stdlib urllib; truststore = verify TLS via the OS trust store
+truststore

@@ -1,0 +1,1056 @@
+{
+ "left_out": "3.28.57 AM (3)",
+ "ai_pairs": [
+  [
+   "PARACETAMOL (SETAMOL) 500MG TAB",
+   "PARACETAMOL 500MG TAB"
+  ]
+ ],
+ "meds": [
+  {
+   "name": "SUMATRAN 50MG",
+   "dose_text": "TAKE ONE TAB",
+   "frequency_text": "ONCE A DAY",
+   "timing_text": "",
+   "purpose_text": "for Migraine",
+   "cautions": "",
+   "source_clinic": "Lifeline Medical Group Sengkang Pte Ltd",
+   "bucket": "scheduled",
+   "times": [
+    "09:00"
+   ],
+   "times_source": "user",
+   "photo_path": "",
+   "compartment": 1,
+   "dup_checked": false,
+   "verify": {
+    "mode": "dual",
+    "fields": {
+     "name": {
+      "verified": true,
+      "a": "SUMATRAN 50MG",
+      "b": "SUMATRAN 50MG"
+     },
+     "dose_text": {
+      "verified": true,
+      "a": "TAKE ONE TAB",
+      "b": "TAKE ONE TAB"
+     },
+     "frequency_text": {
+      "verified": true,
+      "a": "ONCE A DAY",
+      "b": "ONCE A DAY"
+     },
+     "timing_text": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "purpose_text": {
+      "verified": true,
+      "a": "for Migraine",
+      "b": "for Migraine"
+     },
+     "cautions": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "source_clinic": {
+      "verified": true,
+      "a": "Lifeline Medical Group Sengkang Pte Ltd",
+      "b": "Lifeline Medical Group Sengkang Pte Ltd"
+     },
+     "bucket": {
+      "verified": true,
+      "a": "scheduled",
+      "b": "scheduled"
+     }
+    }
+   },
+   "translations": {
+    "zh": {
+     "name": "SUMATRAN 50MG",
+     "dose_text": "服用一 TAB",
+     "timing_text": "",
+     "purpose_text": "用于偏头痛",
+     "cautions": ""
+    },
+    "ms": {
+     "name": "SUMATRAN 50MG",
+     "dose_text": "AMBIL SATU TAB",
+     "timing_text": "",
+     "purpose_text": "untuk Migrain",
+     "cautions": ""
+    },
+    "ta": {
+     "name": "SUMATRAN 50MG",
+     "dose_text": "ஒரு TAB எடுத்துக்கொள்ளவும்",
+     "timing_text": "",
+     "purpose_text": "ஒற்றைத் தலைவலிக்கு",
+     "cautions": ""
+    },
+    "tl": {
+     "name": "SUMATRAN 50MG",
+     "dose_text": "UMINOM NG ISANG TAB",
+     "timing_text": "",
+     "purpose_text": "para sa Migraine",
+     "cautions": ""
+    },
+    "id": {
+     "name": "SUMATRAN 50MG",
+     "dose_text": "MINUM SATU TAB",
+     "timing_text": "",
+     "purpose_text": "untuk Migrain",
+     "cautions": ""
+    },
+    "my": {
+     "name": "SUMATRAN 50MG",
+     "dose_text": "TAB တစ်ခု သောက်ပါ",
+     "timing_text": "",
+     "purpose_text": "ခေါင်းတစ်ခြမ်းကိုက်ခြင်းအတွက်",
+     "cautions": ""
+    },
+    "bn": {
+     "name": "SUMATRAN 50MG",
+     "dose_text": "একটি TAB সেবন করুন",
+     "timing_text": "",
+     "purpose_text": "মাইগ্রেনের জন্য",
+     "cautions": ""
+    }
+   },
+   "photo_file": "WhatsApp Image 2026-11-28 at 3.28.57 AM (1).jpeg",
+   "tablets_remaining": 2,
+   "tablets_per_dose": 1,
+   "low_stock_threshold": 5
+  },
+  {
+   "name": "HYOMIDE [Hyoscine Butylbromide] 10mg Tablet.",
+   "dose_text": "Take 1.0 tablet(s)",
+   "frequency_text": "3 times daily",
+   "timing_text": "",
+   "purpose_text": "FOR STOMACH PAIN/CRAMPS..",
+   "cautions": "May cause drowsiness. Avoid alcohol or driving.",
+   "source_clinic": "Telemedicine | DA Clinic @ Ang Mo Kio",
+   "bucket": "scheduled",
+   "times": [
+    "08:00",
+    "14:00",
+    "20:00"
+   ],
+   "times_source": "user",
+   "photo_path": "",
+   "compartment": 2,
+   "dup_checked": false,
+   "verify": {
+    "mode": "dual",
+    "fields": {
+     "name": {
+      "verified": true,
+      "a": "HYOMIDE [Hyoscine Butylbromide] 10mg Tablet.",
+      "b": "HYOMIDE (Hyoscine Butylbromide) 10mg Tablet",
+      "punct": true
+     },
+     "dose_text": {
+      "verified": true,
+      "a": "Take 1.0 tablet(s)",
+      "b": "Take 1.0 tablet(s)"
+     },
+     "frequency_text": {
+      "verified": true,
+      "a": "3 times daily",
+      "b": "3 times daily"
+     },
+     "timing_text": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "purpose_text": {
+      "verified": true,
+      "a": "FOR STOMACH PAIN/CRAMPS..",
+      "b": "FOR STOMACH PAIN/CRAMPS.",
+      "punct": true
+     },
+     "cautions": {
+      "verified": true,
+      "a": "May cause drowsiness. Avoid alcohol or driving.",
+      "b": "May cause drowsiness. Avoid alcohol or driving."
+     },
+     "source_clinic": {
+      "verified": true,
+      "a": "Telemedicine | DA Clinic @ Ang Mo Kio",
+      "b": "Telemedicine | DA Clinic @ Ang Mo Kio"
+     },
+     "bucket": {
+      "verified": true,
+      "a": "scheduled",
+      "b": "scheduled"
+     }
+    }
+   },
+   "translations": {
+    "zh": {
+     "name": "HYOMIDE [Hyoscine Butylbromide] 10mg 片剂。 (HYOMIDE [Hyoscine Butylbromide] 10mg Tablet.)",
+     "dose_text": "服用 1.0 片",
+     "timing_text": "",
+     "purpose_text": "用于胃痛/绞痛..",
+     "cautions": "可能引起嗜睡。避免酒精或驾驶。"
+    },
+    "ms": {
+     "name": "HYOMIDE [Hyoscine Butylbromide] 10mg Tablet.",
+     "dose_text": "Ambil 1.0 tablet",
+     "timing_text": "",
+     "purpose_text": "UNTUK SAKIT PERUT/KEJANG PERUT..",
+     "cautions": "Boleh menyebabkan rasa mengantuk. Elakkan alkohol atau memandu."
+    },
+    "ta": {
+     "name": "HYOMIDE [Hyoscine Butylbromide] 10mg மாத்திரை. (HYOMIDE [Hyoscine Butylbromide] 10mg Tablet.)",
+     "dose_text": "1.0 மாத்திரை(கள்) எடுத்துக்கொள்ளவும்",
+     "timing_text": "",
+     "purpose_text": "வயிற்று வலி/பிடிப்புகளுக்கு..",
+     "cautions": "தூக்கக் கலக்கத்தை ஏற்படுத்தலாம். மதுவையோ வாகனம் ஓட்டுவதையோ தவிர்க்கவும்."
+    },
+    "tl": {
+     "name": "HYOMIDE [Hyoscine Butylbromide] 10mg Tableta. (HYOMIDE [Hyoscine Butylbromide] 10mg Tablet.)",
+     "dose_text": "Uminom ng 1.0 tableta",
+     "timing_text": "",
+     "purpose_text": "PARA SA PANANAKIT/PULIKAT NG TIYAN..",
+     "cautions": "Maaaring magdulot ng pagkaantok. Iwasan ang alak o pagmamaneho."
+    },
+    "id": {
+     "name": "HYOMIDE [Hyoscine Butylbromide] 10mg Tablet.",
+     "dose_text": "Minum 1.0 tablet",
+     "timing_text": "",
+     "purpose_text": "UNTUK NYERI/KRAM PERUT..",
+     "cautions": "Dapat menyebabkan kantuk. Hindari alkohol atau mengemudi."
+    },
+    "my": {
+     "name": "HYOMIDE [Hyoscine Butylbromide] 10mg ဆေးပြား။ (HYOMIDE [Hyoscine Butylbromide] 10mg Tablet.)",
+     "dose_text": "ဆေးပြား 1.0 ပြား သောက်ပါ",
+     "timing_text": "",
+     "purpose_text": "ဗိုက်နာခြင်း/ဗိုက်အောင့်ခြင်းအတွက်..",
+     "cautions": "အိပ်ငိုက်စေနိုင်သည်။ အရက် သို့မဟုတ် ကားမောင်းခြင်းကို ရှောင်ပါ။"
+    },
+    "bn": {
+     "name": "HYOMIDE [Hyoscine Butylbromide] 10mg ট্যাবলেট। (HYOMIDE [Hyoscine Butylbromide] 10mg Tablet.)",
+     "dose_text": "1.0 টি ট্যাবলেট সেবন করুন",
+     "timing_text": "",
+     "purpose_text": "পেট ব্যথা/খিঁচুনির জন্য..",
+     "cautions": "তন্দ্রাচ্ছন্নতা হতে পারে। অ্যালকোহল বা গাড়ি চালানো এড়িয়ে চলুন।"
+    }
+   },
+   "photo_file": "WhatsApp Image 2026-11-28 at 3.28.57 AM (2).jpeg"
+  },
+  {
+   "name": "TEVA CHLORPHENIRAMINE4MG 50S",
+   "dose_text": "ONE TO BE TAKEN",
+   "frequency_text": "THREE TIMES DAILY",
+   "timing_text": "",
+   "purpose_text": "",
+   "cautions": "MAY CAUSE DROWSINESS, AVOID ALCOHOL",
+   "source_clinic": "Unity",
+   "bucket": "scheduled",
+   "times": [
+    "08:00",
+    "14:00",
+    "20:00"
+   ],
+   "times_source": "user",
+   "photo_path": "",
+   "compartment": 3,
+   "dup_checked": false,
+   "verify": {
+    "mode": "dual",
+    "fields": {
+     "name": {
+      "verified": false,
+      "a": "TEVA CHLORPHENIRAMINE4MG 50S",
+      "b": "CHLORPHENIRAMINE 4MG/G50S",
+      "resolved": true
+     },
+     "dose_text": {
+      "verified": false,
+      "a": "ONE TO BE TAKEN",
+      "b": "ONE",
+      "resolved": true
+     },
+     "frequency_text": {
+      "verified": true,
+      "a": "THREE TIMES DAILY",
+      "b": "THREE TIMES DAILY"
+     },
+     "timing_text": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "purpose_text": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "cautions": {
+      "verified": true,
+      "a": "MAY CAUSE DROWSINESS, AVOID ALCOHOL",
+      "b": "MAY CAUSE DROWSINESS. AVOID ALCOHOL",
+      "punct": true
+     },
+     "source_clinic": {
+      "verified": true,
+      "a": "Unity",
+      "b": "Unity"
+     },
+     "bucket": {
+      "verified": true,
+      "a": "scheduled",
+      "b": "scheduled"
+     }
+    }
+   },
+   "translations": {
+    "zh": {
+     "name": "TEVA CHLORPHENIRAMINE4MG 50S",
+     "dose_text": "服用一个",
+     "timing_text": "",
+     "purpose_text": "",
+     "cautions": "可能引起嗜睡，避免酒精"
+    },
+    "ms": {
+     "name": "TEVA CHLORPHENIRAMINE4MG 50S",
+     "dose_text": "SATU UNTUK DIAMBIL",
+     "timing_text": "",
+     "purpose_text": "",
+     "cautions": "BOLEH MENYEBABKAN MENGANTUK, ELAKKAN ALKOHOL"
+    },
+    "ta": {
+     "name": "TEVA CHLORPHENIRAMINE4MG 50S",
+     "dose_text": "ஒன்று எடுத்துக்கொள்ளப்பட வேண்டும்",
+     "timing_text": "",
+     "purpose_text": "",
+     "cautions": "தூக்கக் கலக்கத்தை ஏற்படுத்தலாம், மதுவைத் தவிர்க்கவும்"
+    },
+    "tl": {
+     "name": "TEVA CHLORPHENIRAMINE4MG 50S",
+     "dose_text": "ISA ANG DAPAT INUMIN",
+     "timing_text": "",
+     "purpose_text": "",
+     "cautions": "MAAARING MAGDULOT NG PAGKAANTOK, IWASAN ANG ALAK"
+    },
+    "id": {
+     "name": "TEVA CHLORPHENIRAMINE4MG 50S",
+     "dose_text": "SATU UNTUK DIMINUM",
+     "timing_text": "",
+     "purpose_text": "",
+     "cautions": "DAPAT MENYEBABKAN KANTUK, HINDARI ALKOHOL"
+    },
+    "my": {
+     "name": "TEVA CHLORPHENIRAMINE4MG 50S",
+     "dose_text": "တစ်ခု သောက်ရန်",
+     "timing_text": "",
+     "purpose_text": "",
+     "cautions": "အိပ်ငိုက်စေနိုင်သည်၊ အရက် ရှောင်ပါ"
+    },
+    "bn": {
+     "name": "TEVA CHLORPHENIRAMINE4MG 50S",
+     "dose_text": "একটি গ্রহণ করতে হবে",
+     "timing_text": "",
+     "purpose_text": "",
+     "cautions": "তন্দ্রাচ্ছন্নতা সৃষ্টি করতে পারে, অ্যালকোহল এড়িয়ে চলুন"
+    }
+   },
+   "photo_file": "WhatsApp Image 2026-11-28 at 3.28.57 AM (4).jpeg"
+  },
+  {
+   "name": "MetoCLOPramide 10MG TAB",
+   "dose_text": "TAKE ONE TABLET",
+   "frequency_text": "3 TIMES DAILY WHEN NECESSARY",
+   "timing_text": "TAKE HALF TO ONE HOUR BEFORE FOOD.",
+   "purpose_text": "Nausea or Vomiting",
+   "cautions": "MAY CAUSE DROWSINESS. DO NOT DRIVE OR OPERATE MACHINERY.",
+   "source_clinic": "SENGKANG GENERAL HOSPITAL, Inpatient Pharmacy",
+   "bucket": "asneeded",
+   "times": [],
+   "times_source": "user",
+   "photo_path": "",
+   "compartment": null,
+   "dup_checked": false,
+   "verify": {
+    "mode": "dual",
+    "fields": {
+     "name": {
+      "verified": false,
+      "a": "MetoCLOPramide 10MG TAB",
+      "b": "MetaCLOPramide 10MG TAB",
+      "resolved": true
+     },
+     "dose_text": {
+      "verified": true,
+      "a": "TAKE ONE TABLET",
+      "b": "TAKE ONE TABLET"
+     },
+     "frequency_text": {
+      "verified": true,
+      "a": "3 TIMES DAILY WHEN NECESSARY",
+      "b": "3 TIMES DAILY WHEN NECESSARY"
+     },
+     "timing_text": {
+      "verified": true,
+      "a": "TAKE HALF TO ONE HOUR BEFORE FOOD.",
+      "b": "TAKE HALF TO ONE HOUR BEFORE FOOD",
+      "punct": true
+     },
+     "purpose_text": {
+      "verified": true,
+      "a": "Nausea or Vomiting",
+      "b": "Nausea or Vomiting"
+     },
+     "cautions": {
+      "verified": false,
+      "a": "MAY CAUSE DROWSINESS. O NOT DRIVE OR OPERATE MACHINERY.",
+      "b": "MAY CAUSE DROWSINESS. DO NOT DRIVE OR OPERATE MACHINERY.",
+      "resolved": true
+     },
+     "source_clinic": {
+      "verified": true,
+      "a": "SENGKANG GENERAL HOSPITAL, Inpatient Pharmacy",
+      "b": "SENGKANG GENERAL HOSPITAL, Inpatient Pharmacy"
+     },
+     "bucket": {
+      "verified": true,
+      "a": "asneeded",
+      "b": "asneeded"
+     }
+    }
+   },
+   "translations": {
+    "zh": {
+     "name": "MetoCLOPramide 10MG TAB",
+     "dose_text": "服用一片",
+     "timing_text": "饭前半小时至一小时服用。",
+     "purpose_text": "恶心或呕吐",
+     "cautions": "可能引起嗜睡。请勿驾驶或操作机器。"
+    },
+    "ms": {
+     "name": "MetoCLOPramide 10MG TAB",
+     "dose_text": "AMBIL SATU TABLET",
+     "timing_text": "AMBIL SETENGAH HINGGA SATU JAM SEBELUM MAKAN.",
+     "purpose_text": "Loya atau Muntah",
+     "cautions": "BOLEH MENYEBABKAN MENGANTUK. JANGAN MEMANDU ATAU MENGENDALIKAN JENTERA."
+    },
+    "ta": {
+     "name": "MetoCLOPramide 10MG TAB",
+     "dose_text": "ஒரு மாத்திரை எடுத்துக்கொள்ளவும்",
+     "timing_text": "உணவுக்கு அரை மணி நேரம் முதல் ஒரு மணி நேரம் முன்பு எடுத்துக்கொள்ளவும்.",
+     "purpose_text": "குமட்டல் அல்லது வாந்தி",
+     "cautions": "தூக்கக் கலக்கத்தை ஏற்படுத்தக்கூடும். வாகனம் ஓட்டவோ இயந்திரங்களை இயக்கவோ வேண்டாம்."
+    },
+    "tl": {
+     "name": "MetoCLOPramide 10MG TAB",
+     "dose_text": "UMINOM NG ISANG TABLETA",
+     "timing_text": "INUMIN NANG KALAHATING ORAS HANGGANG ISANG ORAS BAGO KUMAIN.",
+     "purpose_text": "Pagduduwal o Pagsusuka",
+     "cautions": "MAAARING MAGDULOT NG PAGKAANTOK. HUWAG MAGMANEHO O MAGPAANDAR NG MAKINARYA."
+    },
+    "id": {
+     "name": "MetoCLOPramide 10MG TAB",
+     "dose_text": "MINUM SATU TABLET",
+     "timing_text": "MINUM SETENGAH HINGGA SATU JAM SEBELUM MAKAN.",
+     "purpose_text": "Mual atau Muntah",
+     "cautions": "DAPAT MENYEBABKAN KANTUK. JANGAN MENGEMUDI ATAU MENGOPERASIKAN MESIN."
+    },
+    "my": {
+     "name": "MetoCLOPramide 10MG TAB",
+     "dose_text": "ဆေးပြား တစ်ပြား သောက်ပါ",
+     "timing_text": "အစာမစားမီ နာရီဝက်မှ တစ်နာရီအလိုတွင် သောက်ပါ။",
+     "purpose_text": "ပျို့ချင်ခြင်း သို့မဟုတ် အန်ခြင်း",
+     "cautions": "အိပ်ငိုက်စေနိုင်သည်။ ကားမမောင်းပါနှင့် သို့မဟုတ် စက်ယန္တရားများကို မကိုင်တွယ်လည်ပတ်ပါနှင့်။"
+    },
+    "bn": {
+     "name": "MetoCLOPramide 10MG TAB",
+     "dose_text": "একটি ট্যাবলেট সেবন করুন",
+     "timing_text": "খাবারের আধা ঘণ্টা থেকে এক ঘণ্টা আগে সেবন করুন।",
+     "purpose_text": "বমি বমি ভাব অথবা বমি",
+     "cautions": "তন্দ্রাভাব হতে পারে। গাড়ি চালাবেন না অথবা যন্ত্রপাতি পরিচালনা করবেন না।"
+    }
+   },
+   "photo_file": "WhatsApp Image 2026-11-28 at 3.28.57 AM.jpeg"
+  },
+  {
+   "name": "PONSTAN 250MG (NAPAN)",
+   "dose_text": "TAKE 2 CAPS",
+   "frequency_text": "3 TIMES DAILY",
+   "timing_text": "AFTER MEAL",
+   "purpose_text": "Fever/Headache/Pain",
+   "cautions": "",
+   "source_clinic": "LIFELINE MEDICAL GROUP SENGKANG PTE LTD",
+   "bucket": "scheduled",
+   "times": [
+    "08:00",
+    "14:00",
+    "20:00"
+   ],
+   "times_source": "user",
+   "photo_path": "",
+   "compartment": 4,
+   "dup_checked": false,
+   "verify": {
+    "mode": "dual",
+    "fields": {
+     "name": {
+      "verified": false,
+      "a": "PONSTAN 250MG (NAPAN)",
+      "b": "PONSTAN 250MG (HAPAN)",
+      "resolved": true
+     },
+     "dose_text": {
+      "verified": true,
+      "a": "TAKE 2 CAPS",
+      "b": "TAKE 2 CAPS"
+     },
+     "frequency_text": {
+      "verified": true,
+      "a": "3 TIMES DAILY",
+      "b": "3 TIMES DAILY"
+     },
+     "timing_text": {
+      "verified": true,
+      "a": "AFTER MEAL",
+      "b": "AFTER MEAL"
+     },
+     "purpose_text": {
+      "verified": true,
+      "a": "Fever/Headache/Pain",
+      "b": "Fever/Headache/Pain"
+     },
+     "cautions": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "source_clinic": {
+      "verified": true,
+      "a": "LIFELINE MEDICAL GROUP SENGKANG PTE LTD",
+      "b": "LIFELINE MEDICAL GROUP SENGKANG PTE LTD"
+     },
+     "bucket": {
+      "verified": true,
+      "a": "scheduled",
+      "b": "scheduled"
+     }
+    }
+   },
+   "translations": {
+    "zh": {
+     "name": "PONSTAN 250MG (NAPAN)",
+     "dose_text": "服用 2 CAPS",
+     "timing_text": "饭后",
+     "purpose_text": "发烧/头痛/疼痛",
+     "cautions": ""
+    },
+    "ms": {
+     "name": "PONSTAN 250MG (NAPAN)",
+     "dose_text": "AMBIL 2 CAPS",
+     "timing_text": "SELEPAS MAKAN",
+     "purpose_text": "Demam/Sakit kepala/Sakit",
+     "cautions": ""
+    },
+    "ta": {
+     "name": "PONSTAN 250MG (NAPAN)",
+     "dose_text": "2 CAPS எடுத்துக்கொள்ளவும்",
+     "timing_text": "உணவுக்குப் பின்",
+     "purpose_text": "காய்ச்சல்/தலைவலி/வலி",
+     "cautions": ""
+    },
+    "tl": {
+     "name": "PONSTAN 250MG (NAPAN)",
+     "dose_text": "UMINOM NG 2 CAPS",
+     "timing_text": "PAGKATAPOS KUMAIN",
+     "purpose_text": "Lagnat/Sakit ng ulo/Pananakit",
+     "cautions": ""
+    },
+    "id": {
+     "name": "PONSTAN 250MG (NAPAN)",
+     "dose_text": "MINUM 2 CAPS",
+     "timing_text": "SESUDAH MAKAN",
+     "purpose_text": "Demam/Sakit kepala/Nyeri",
+     "cautions": ""
+    },
+    "my": {
+     "name": "PONSTAN 250MG (NAPAN)",
+     "dose_text": "2 CAPS သောက်ပါ",
+     "timing_text": "အစာစားပြီးနောက်",
+     "purpose_text": "အဖျား/ခေါင်းကိုက်ခြင်း/နာကျင်ခြင်း",
+     "cautions": ""
+    },
+    "bn": {
+     "name": "PONSTAN 250MG (NAPAN)",
+     "dose_text": "2 CAPS সেবন করুন",
+     "timing_text": "খাবারের পরে",
+     "purpose_text": "জ্বর/মাথাব্যথা/ব্যথা",
+     "cautions": ""
+    }
+   },
+   "photo_file": "WhatsApp Image 2026-11-28 at 3.28.58 AM (1).jpeg"
+  },
+  {
+   "name": "TraMADol HCL 50MG TAB",
+   "dose_text": "TAKE ONE TABLET",
+   "frequency_text": "3 TIMES DAILY WHEN NECESSARY",
+   "timing_text": "TAKE WITH OR AFTER FOOD.",
+   "purpose_text": "Pain",
+   "cautions": "MAY CAUSE DROWSINESS. DO NOT DRIVE OR OPERATE MACHINERY.",
+   "source_clinic": "SENGKANG GENERAL HOSPITAL, Inpatient Pharmacy",
+   "bucket": "asneeded",
+   "times": [],
+   "times_source": "user",
+   "photo_path": "",
+   "compartment": null,
+   "dup_checked": false,
+   "verify": {
+    "mode": "dual",
+    "fields": {
+     "name": {
+      "verified": true,
+      "a": "TraMADol HCL 50MG TAB",
+      "b": "TraMADol HCL 50MG TAB"
+     },
+     "dose_text": {
+      "verified": true,
+      "a": "TAKE ONE TABLET",
+      "b": "TAKE ONE TABLET"
+     },
+     "frequency_text": {
+      "verified": true,
+      "a": "3 TIMES DAILY WHEN NECESSARY",
+      "b": "3 TIMES DAILY WHEN NECESSARY"
+     },
+     "timing_text": {
+      "verified": true,
+      "a": "TAKE WITH OR AFTER FOOD.",
+      "b": "TAKE WITH OR AFTER FOOD."
+     },
+     "purpose_text": {
+      "verified": true,
+      "a": "Pain",
+      "b": "Pain"
+     },
+     "cautions": {
+      "verified": true,
+      "a": "MAY CAUSE DROWSINESS. DO NOT DRIVE OR OPERATE MACHINERY.",
+      "b": "MAY CAUSE DROWSINESS. DO NOT DRIVE OR OPERATE MACHINERY."
+     },
+     "source_clinic": {
+      "verified": true,
+      "a": "SENGKANG GENERAL HOSPITAL, Inpatient Pharmacy",
+      "b": "SENGKANG GENERAL HOSPITAL, Inpatient Pharmacy"
+     },
+     "bucket": {
+      "verified": true,
+      "a": "asneeded",
+      "b": "asneeded"
+     }
+    }
+   },
+   "translations": {
+    "zh": {
+     "name": "TraMADol HCL 50MG TAB",
+     "dose_text": "服用一片",
+     "timing_text": "与食物同服或饭后服用。",
+     "purpose_text": "疼痛",
+     "cautions": "可能引起嗜睡。请勿驾驶或操作机器。"
+    },
+    "ms": {
+     "name": "TraMADol HCL 50MG TAB",
+     "dose_text": "AMBIL SATU TABLET",
+     "timing_text": "AMBIL BERSAMA ATAU SELEPAS MAKANAN.",
+     "purpose_text": "Sakit",
+     "cautions": "BOLEH MENYEBABKAN MENGANTUK. JANGAN MEMANDU ATAU MENGENDALIKAN JENTERA."
+    },
+    "ta": {
+     "name": "TraMADol HCL 50MG TAB",
+     "dose_text": "ஒரு மாத்திரை எடுத்துக்கொள்ளவும்",
+     "timing_text": "உணவுடன் அல்லது உணவுக்குப் பின் எடுத்துக்கொள்ளவும்.",
+     "purpose_text": "வலி",
+     "cautions": "தூக்கக் கலக்கத்தை ஏற்படுத்தலாம். வாகனம் ஓட்டவோ இயந்திரங்களை இயக்கவோ வேண்டாம்."
+    },
+    "tl": {
+     "name": "TraMADol HCL 50MG TAB",
+     "dose_text": "UMINOM NG ISANG TABLETA",
+     "timing_text": "INUMIN KASABAY O PAGKATAPOS KUMAIN.",
+     "purpose_text": "Pananakit",
+     "cautions": "MAAARING MAGDULOT NG PAGKAANTOK. HUWAG MAGMANEHO O MAGPAANDAR NG MAKINARYA."
+    },
+    "id": {
+     "name": "TraMADol HCL 50MG TAB",
+     "dose_text": "MINUM SATU TABLET",
+     "timing_text": "MINUM BERSAMA ATAU SESUDAH MAKAN.",
+     "purpose_text": "Nyeri",
+     "cautions": "DAPAT MENYEBABKAN KANTUK. JANGAN MENGEMUDI ATAU MENGOPERASIKAN MESIN."
+    },
+    "my": {
+     "name": "TraMADol HCL 50MG TAB",
+     "dose_text": "ဆေးပြား တစ်ပြား သောက်ပါ",
+     "timing_text": "အစာနှင့်အတူ သို့မဟုတ် အစာစားပြီးနောက် သောက်ပါ။",
+     "purpose_text": "နာကျင်ခြင်း",
+     "cautions": "အိပ်ငိုက်စေနိုင်သည်။ ယာဉ်မောင်းခြင်း သို့မဟုတ် စက်ယန္တရားများ လည်ပတ်ခြင်း မပြုလုပ်ပါနှင့်။"
+    },
+    "bn": {
+     "name": "TraMADol HCL 50MG TAB",
+     "dose_text": "একটি ট্যাবলেট সেবন করুন",
+     "timing_text": "খাবারের সাথে বা খাবারের পরে সেবন করুন।",
+     "purpose_text": "ব্যথা",
+     "cautions": "তন্দ্রাচ্ছন্নতা সৃষ্টি করতে পারে। গাড়ি চালাবেন না বা যন্ত্রপাতি চালাবেন না।"
+    }
+   },
+   "photo_file": "WhatsApp Image 2026-11-28 at 3.28.58 AM (2).jpeg"
+  },
+  {
+   "name": "PARACETAMOL 500MG TAB",
+   "dose_text": "TAKE TWO TABLETS",
+   "frequency_text": "4 TIMES DAILY",
+   "timing_text": "MAY BE TAKEN WITH OR WITHOUT FOOD.",
+   "purpose_text": "",
+   "cautions": "DO NOT TAKE MORE THAN 8 TABLETS IN 24 HOURS.",
+   "source_clinic": "SENGKANG GENERAL HOSPITAL, Inpatient Pharmacy",
+   "bucket": "scheduled",
+   "times": [
+    "08:00",
+    "12:00",
+    "17:00",
+    "21:00"
+   ],
+   "times_source": "user",
+   "photo_path": "",
+   "compartment": 5,
+   "dup_checked": false,
+   "verify": {
+    "mode": "dual",
+    "fields": {
+     "name": {
+      "verified": true,
+      "a": "PARACETAMOL 500MG TAB",
+      "b": "PARACETAMOL 500MG TAB"
+     },
+     "dose_text": {
+      "verified": true,
+      "a": "TAKE TWO TABLETS",
+      "b": "TAKE TWO TABLETS"
+     },
+     "frequency_text": {
+      "verified": true,
+      "a": "4 TIMES DAILY",
+      "b": "4 TIMES DAILY"
+     },
+     "timing_text": {
+      "verified": true,
+      "a": "MAY BE TAKEN WITH OR WITHOUT FOOD.",
+      "b": "MAY BE TAKEN WITH OR WITHOUT FOOD."
+     },
+     "purpose_text": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "cautions": {
+      "verified": true,
+      "a": "DO NOT TAKE MORE THAN 8 TABLETS IN 24 HOURS.",
+      "b": "DO NOT TAKE MORE THAN 8 TABLETS IN 24 HOURS."
+     },
+     "source_clinic": {
+      "verified": true,
+      "a": "SENGKANG GENERAL HOSPITAL, Inpatient Pharmacy",
+      "b": "SENGKANG GENERAL HOSPITAL, Inpatient Pharmacy"
+     },
+     "bucket": {
+      "verified": true,
+      "a": "scheduled",
+      "b": "scheduled"
+     }
+    }
+   },
+   "translations": {
+    "zh": {
+     "name": "PARACETAMOL 500MG TAB",
+     "dose_text": "服用两片",
+     "timing_text": "可与食物同服或不与食物同服。",
+     "purpose_text": "",
+     "cautions": "24小时内服用不得超过8片。"
+    },
+    "ms": {
+     "name": "PARACETAMOL 500MG TAB",
+     "dose_text": "AMBIL DUA TABLET",
+     "timing_text": "BOLEH DIAMBIL BERSAMA ATAU TANPA MAKANAN.",
+     "purpose_text": "",
+     "cautions": "JANGAN AMBIL LEBIH DARIPADA 8 TABLET DALAM 24 JAM."
+    },
+    "ta": {
+     "name": "PARACETAMOL 500MG TAB",
+     "dose_text": "இரண்டு மாத்திரைகளை எடுத்துக்கொள்ளவும்",
+     "timing_text": "உணவுடன் அல்லது உணவு இல்லாமல் எடுத்துக்கொள்ளலாம்.",
+     "purpose_text": "",
+     "cautions": "24 மணி நேரத்தில் 8 மாத்திரைகளுக்கு மேல் எடுத்துக்கொள்ள வேண்டாம்."
+    },
+    "tl": {
+     "name": "PARACETAMOL 500MG TAB",
+     "dose_text": "UMINOM NG DALAWANG TABLETA",
+     "timing_text": "MAAARING INUMIN NANG MAY PAGKAIN O WALANG PAGKAIN.",
+     "purpose_text": "",
+     "cautions": "HUWAG UMINOM NG HIGIT SA 8 TABLETA SA LOOB NG 24 ORAS."
+    },
+    "id": {
+     "name": "PARACETAMOL 500MG TAB",
+     "dose_text": "MINUM DUA TABLET",
+     "timing_text": "BOLEH DIMINUM BERSAMA ATAU TANPA MAKANAN.",
+     "purpose_text": "",
+     "cautions": "JANGAN MINUM LEBIH DARI 8 TABLET DALAM 24 JAM."
+    },
+    "my": {
+     "name": "PARACETAMOL 500MG TAB",
+     "dose_text": "ဆေးပြား နှစ်ပြား သောက်ပါ",
+     "timing_text": "အစာနှင့်တွဲ၍ဖြစ်စေ၊ အစာမပါဘဲဖြစ်စေ သောက်နိုင်သည်။",
+     "purpose_text": "",
+     "cautions": "24 နာရီအတွင်း ဆေးပြား 8 ပြားထက် ပို၍ မသောက်ပါနှင့်။"
+    },
+    "bn": {
+     "name": "PARACETAMOL 500MG TAB",
+     "dose_text": "দুটি ট্যাবলেট সেবন করুন",
+     "timing_text": "খাবারের সাথে বা খাবার ছাড়া সেবন করা যেতে পারে।",
+     "purpose_text": "",
+     "cautions": "24 ঘণ্টায় 8টির বেশি ট্যাবলেট সেবন করবেন না।"
+    }
+   },
+   "photo_file": "WhatsApp Image 2026-11-28 at 3.28.58 AM (3).jpeg"
+  },
+  {
+   "name": "PARACETAMOL (SETAMOL) 500MG TAB",
+   "dose_text": "TAKE 2 TAB",
+   "frequency_text": "4 TIMES DAILY",
+   "timing_text": "",
+   "purpose_text": "Fever/Headache/Pain",
+   "cautions": "",
+   "source_clinic": "LIFELINE MEDICAL GROUP SENGKANG PTE LTD",
+   "bucket": "scheduled",
+   "times": [
+    "08:00",
+    "12:00",
+    "17:00",
+    "21:00"
+   ],
+   "times_source": "user",
+   "photo_path": "",
+   "compartment": 5,
+   "dup_checked": false,
+   "verify": {
+    "mode": "dual",
+    "fields": {
+     "name": {
+      "verified": true,
+      "a": "PARACETAMOL (SETAMOL) 500MG TAB",
+      "b": "PARACETAMOL (SETAMOL) 500MG TAB"
+     },
+     "dose_text": {
+      "verified": true,
+      "a": "TAKE 2 TAB",
+      "b": "TAKE 2 TAB"
+     },
+     "frequency_text": {
+      "verified": true,
+      "a": "4 TIMES DAILY",
+      "b": "4 TIMES DAILY"
+     },
+     "timing_text": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "purpose_text": {
+      "verified": true,
+      "a": "Fever/Headache/Pain",
+      "b": "Fever/Headache/Pain"
+     },
+     "cautions": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "source_clinic": {
+      "verified": true,
+      "a": "LIFELINE MEDICAL GROUP SENGKANG PTE LTD",
+      "b": "LIFELINE MEDICAL GROUP SENGKANG PTE LTD"
+     },
+     "bucket": {
+      "verified": true,
+      "a": "scheduled",
+      "b": "scheduled"
+     }
+    }
+   },
+   "translations": {
+    "zh": {
+     "name": "PARACETAMOL (SETAMOL) 500MG TAB",
+     "dose_text": "服用 2 TAB",
+     "timing_text": "",
+     "purpose_text": "发烧/头痛/疼痛",
+     "cautions": ""
+    },
+    "ms": {
+     "name": "PARACETAMOL (SETAMOL) 500MG TAB",
+     "dose_text": "AMBIL 2 TAB",
+     "timing_text": "",
+     "purpose_text": "Demam/Sakit kepala/Sakit",
+     "cautions": ""
+    },
+    "ta": {
+     "name": "PARACETAMOL (SETAMOL) 500MG TAB",
+     "dose_text": "2 TAB எடுத்துக் கொள்ளவும்",
+     "timing_text": "",
+     "purpose_text": "காய்ச்சல்/தலைவலி/வலி",
+     "cautions": ""
+    },
+    "tl": {
+     "name": "PARACETAMOL (SETAMOL) 500MG TAB",
+     "dose_text": "UMINOM NG 2 TAB",
+     "timing_text": "",
+     "purpose_text": "Lagnat/Sakit ng ulo/Pananakit",
+     "cautions": ""
+    },
+    "id": {
+     "name": "PARACETAMOL (SETAMOL) 500MG TAB",
+     "dose_text": "MINUM 2 TAB",
+     "timing_text": "",
+     "purpose_text": "Demam/Sakit kepala/Nyeri",
+     "cautions": ""
+    },
+    "my": {
+     "name": "PARACETAMOL (SETAMOL) 500MG TAB",
+     "dose_text": "2 TAB သောက်ပါ",
+     "timing_text": "",
+     "purpose_text": "အဖျား/ခေါင်းကိုက်ခြင်း/နာကျင်ခြင်း",
+     "cautions": ""
+    },
+    "bn": {
+     "name": "PARACETAMOL (SETAMOL) 500MG TAB",
+     "dose_text": "2 TAB সেবন করুন",
+     "timing_text": "",
+     "purpose_text": "জ্বর/মাথাব্যথা/ব্যথা",
+     "cautions": ""
+    }
+   },
+   "photo_file": "WhatsApp Image 2026-11-28 at 3.28.58 AM.jpeg"
+  },
+  {
+   "name": "MULTIVITAMIN & MINERALS",
+   "dose_text": "",
+   "frequency_text": "",
+   "timing_text": "",
+   "purpose_text": "REPLENISHES DAILY ESSENTIAL NUTRIENTS",
+   "cautions": "",
+   "source_clinic": "",
+   "bucket": "drawer",
+   "times": [],
+   "times_source": "user",
+   "photo_path": "",
+   "compartment": null,
+   "dup_checked": false,
+   "verify": {
+    "mode": "dual",
+    "fields": {
+     "name": {
+      "verified": true,
+      "a": "MULTIVITAMIN & MINERALS",
+      "b": "MULTIVITAMIN & MINERALS"
+     },
+     "dose_text": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "frequency_text": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "timing_text": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "purpose_text": {
+      "verified": true,
+      "a": "REPLENISHES DAILY ESSENTIAL NUTRIENTS",
+      "b": "REPLENISHES DAILY ESSENTIAL NUTRIENTS"
+     },
+     "cautions": {
+      "verified": true,
+      "a": "",
+      "b": ""
+     },
+     "source_clinic": {
+      "verified": false,
+      "a": "",
+      "b": "Ocean Health",
+      "resolved": true
+     },
+     "bucket": {
+      "verified": true,
+      "a": "drawer",
+      "b": "drawer"
+     }
+    }
+   },
+   "translations": {
+    "zh": {
+     "name": "多种维生素 & 矿物质 (MULTIVITAMIN & MINERALS)",
+     "dose_text": "",
+     "timing_text": "",
+     "purpose_text": "补充每日必需营养素",
+     "cautions": ""
+    },
+    "ms": {
+     "name": "MULTIVITAMIN & MINERAL (MULTIVITAMIN & MINERALS)",
+     "dose_text": "",
+     "timing_text": "",
+     "purpose_text": "MENAMBAH SEMULA NUTRIEN PENTING HARIAN",
+     "cautions": ""
+    },
+    "ta": {
+     "name": "மல்டிவைட்டமின் & தாதுக்கள் (MULTIVITAMIN & MINERALS)",
+     "dose_text": "",
+     "timing_text": "",
+     "purpose_text": "தினசரி அத்தியாவசிய ஊட்டச்சத்துக்களை மீண்டும் நிரப்புகிறது",
+     "cautions": ""
+    },
+    "tl": {
+     "name": "MULTIVITAMIN & MGA MINERAL (MULTIVITAMIN & MINERALS)",
+     "dose_text": "",
+     "timing_text": "",
+     "purpose_text": "PINUPUNAN MULI ANG MGA PANG-ARAW-ARAW NA MAHAHALAGANG SUSTANSYA",
+     "cautions": ""
+    },
+    "id": {
+     "name": "MULTIVITAMIN & MINERAL (MULTIVITAMIN & MINERALS)",
+     "dose_text": "",
+     "timing_text": "",
+     "purpose_text": "MENGISI KEMBALI NUTRISI PENTING HARIAN",
+     "cautions": ""
+    },
+    "my": {
+     "name": "ဘက်စုံဗီတာမင် & သတ္တုဓာတ်များ (MULTIVITAMIN & MINERALS)",
+     "dose_text": "",
+     "timing_text": "",
+     "purpose_text": "နေ့စဉ် မရှိမဖြစ်လိုအပ်သော အာဟာရဓာတ်များကို ပြန်လည်ဖြည့်တင်းပေးသည်",
+     "cautions": ""
+    },
+    "bn": {
+     "name": "মাল্টিভিটামিন & খনিজ পদার্থ (MULTIVITAMIN & MINERALS)",
+     "dose_text": "",
+     "timing_text": "",
+     "purpose_text": "দৈনিক অপরিহার্য পুষ্টি উপাদান পুনরায় পূরণ করে",
+     "cautions": ""
+    }
+   },
+   "photo_file": "WhatsApp Image 2026-11-28 at 5.16.13 AM.jpeg"
+  }
+ ]
+}
